@@ -1,0 +1,71 @@
+# --- Secrets / machine-local ---
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+adbkey
+adbkey.pub
+*.jks
+
+# --- IDE / agent ---
+.cursor/
+.vscode/
+*.swp
+*~
+
+# --- Local unlock / dump scratch (may contain device-specific data) ---
+work/
+
+# --- Python venvs & caches ---
+downloads/mtk-venv/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Logs (often contain serials / USB paths) ---
+downloads/logs/
+*.log
+mtk_printgpt.log
+ice_dl.log
+
+# --- Device-unique / large firmware & dumps (DO NOT publish) ---
+**/*.img
+**/*.sparse.img
+**/*.bin
+**/*.raw
+**/*.tgz
+**/*.tar
+**/*.tar.gz
+**/*.zip
+**/*.rar
+**/*.7z
+**/*.xz
+**/*.deb
+**/*.apk
+downloads/super_work/
+downloads/stock_extract/
+downloads/magisk_work/
+downloads/magisk_patch/
+downloads/magisk_host/
+downloads/official/
+downloads/platform-tools/
+downloads/platform-tools-*/
+downloads/mtkclient/
+downloads/tools/
+downloads/XiaomiRecoverySideload*/
+downloads/twrp-installer*/
+hwparam.json
+downloads/hwparam.json
+ice_fastboot*
+miui_rec*
+md_udc_magisk.img
+
+# Allow documenting empty dirs if needed
+!**/README.md
+!**/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
